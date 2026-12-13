@@ -44,6 +44,14 @@ title = "Family-friendly Apps"
 divider = true
 
 [[languages.en.params.subprojects.groups.list]]
+title = "Draw & Seek AR"
+url = "https://apps.apple.com/us/app/id6806867782?l=en-US"
+description = "Draw your own characters and find them in augmented reality."
+image = "images/draw-and-seek-ar.png"
+w = "900"
+h = "600"
+
+[[languages.en.params.subprojects.groups.list]]
 title = "Tricky Japanese Seasons Quiz"
 url = "https://apps.apple.com/us/app/id6793947794?l=en-US"
 description = "Japan's four seasons, by quiz."
@@ -194,6 +202,14 @@ description = "最近は、わが子の反応をヒントに、親子で遊べ�
 [[languages.ja.params.subprojects.groups]]
 title = "子ども・家族向けアプリ"
 divider = true
+
+[[languages.ja.params.subprojects.groups.list]]
+title = "おえかきARかくれんぼ"
+url = "https://apps.apple.com/jp/app/%E3%81%8A%E3%81%88%E3%81%8B%E3%81%8Dar%E3%81%8B%E3%81%8F%E3%82%8C%E3%82%93%E3%81%BC/id6806867782"
+description = "自分で描いたキャラクターを、カメラで探してかくれんぼ"
+image = "images/draw-and-seek-ar.png"
+w = "900"
+h = "600"
 
 [[languages.ja.params.subprojects.groups.list]]
 title = "ややこしいきせつクイズ"
@@ -348,6 +364,14 @@ title = "适合儿童与家庭的应用"
 divider = true
 
 [[languages.zh.params.subprojects.groups.list]]
+title = "Draw & Seek AR"
+url = "https://apps.apple.com/us/app/id6806867782?l=en"
+description = "画出自己的角色，再用相机在 AR 中寻找它们。"
+image = "images/draw-and-seek-ar.png"
+w = "900"
+h = "600"
+
+[[languages.zh.params.subprojects.groups.list]]
 title = "容易混淆的日本季节测试"
 url = "https://apps.apple.com/us/app/id6793947794?l=zh-Hans-CN"
 description = "日本幼儿园及小学入学考试中的“四季常识”测验"
@@ -498,6 +522,14 @@ description = "最近，我從孩子的反應中得到靈感，開發親子能�
 [[languages.zh-hant.params.subprojects.groups]]
 title = "親子 App"
 divider = true
+
+[[languages.zh-hant.params.subprojects.groups.list]]
+title = "Draw & Seek AR"
+url = "https://apps.apple.com/tw/app/id6806867782?l=en"
+description = "畫出自己的角色，再用相機在 AR 中找出來。"
+image = "images/draw-and-seek-ar.png"
+w = "900"
+h = "600"
 
 [[languages.zh-hant.params.subprojects.groups.list]]
 title = "Tricky Japanese Seasons Quiz"
@@ -652,6 +684,14 @@ title = "아이와 가족을 위한 앱"
 divider = true
 
 [[languages.ko.params.subprojects.groups.list]]
+title = "Draw & Seek AR"
+url = "https://apps.apple.com/kr/app/id6806867782?l=en"
+description = "직접 그린 캐릭터를 카메라로 찾아보는 AR 숨바꼭질."
+image = "images/draw-and-seek-ar.png"
+w = "900"
+h = "600"
+
+[[languages.ko.params.subprojects.groups.list]]
 title = "Tricky Japanese Seasons Quiz"
 url = "https://apps.apple.com/kr/app/id6793947794?l=en"
 description = "일본 초등학교·유치원 입학시험에 나오는 '계절 상식' 퀴즈"
@@ -804,6 +844,14 @@ title = "Apps para niños y familias"
 divider = true
 
 [[languages.es.params.subprojects.groups.list]]
+title = "Draw & Seek AR"
+url = "https://apps.apple.com/es/app/id6806867782?l=en"
+description = "Dibuja tus personajes y búscalos en realidad aumentada."
+image = "images/draw-and-seek-ar.png"
+w = "900"
+h = "600"
+
+[[languages.es.params.subprojects.groups.list]]
 title = "Tricky Japanese Seasons Quiz"
 url = "https://apps.apple.com/es/app/id6793947794?l=en"
 description = "Quiz sobre las estaciones del año, como en las pruebas de admisión a infantil y primaria en Japón."
@@ -954,6 +1002,14 @@ description = "Ces derniers temps, en m’inspirant des réactions de mon enfant
 [[languages.fr.params.subprojects.groups]]
 title = "Apps pour toute la famille"
 divider = true
+
+[[languages.fr.params.subprojects.groups.list]]
+title = "Draw & Seek AR"
+url = "https://apps.apple.com/fr/app/id6806867782?l=en"
+description = "Dessine tes personnages et retrouve-les en réalité augmentée."
+image = "images/draw-and-seek-ar.png"
+w = "900"
+h = "600"
 
 [[languages.fr.params.subprojects.groups.list]]
 title = "Tricky Japanese Seasons Quiz"
